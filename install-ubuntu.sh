@@ -191,7 +191,7 @@ set_up_browser() {
 
 name="22.04 LTS"
 code_name=noble
-release=20260323
+release=20261215
 
 DISTRO_NAME=Ubuntu
 PROGRAM_NAME=$(basename "${0}")
@@ -202,8 +202,8 @@ VERSION_NAME="${name} ${code_name}-${release}"
 SHASUM_CMD=sha256sum
 TRUSTED_SHASUMS=$(
 	cat <<-EOF
-		3c8f36e427583571cb5536b339355b9d9b60c233eb7aed5e51c41b3ceba5accf *noble-server-cloudimg-arm64-root.tar.xz
-		f605e285923f5a8eb66daf0ffef1315c08792bbfccfaded6311b988ee8d547c8 *noble-server-cloudimg-armhf-root.tar.xz
+		4d9ef4fc380bf8f501e98a0457473d10f673d3f3ace5e29bc6187b9a3e7d2b29 *noble-server-cloudimg-arm64-root.tar.xz
+		7fd19e893b2a00a699860fa0c01473c7e5849e6c7b38cc8df801124578be20b7 *noble-server-cloudimg-armhf-root.tar.xz
 	EOF
 )
 
